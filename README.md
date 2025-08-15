@@ -1,11 +1,6 @@
-# mmWave ns-3 module #
 
-This is an [ns-3](https://www.nsnam.org "ns-3 Website") module for the simulation
-of 5G cellular networks operating at mmWaves. A description of this module can be found in [this paper](https://ieeexplore.ieee.org/document/8344116/ "mmwave paper").
-
-Main features:
-
-* Support of a wide range of channel models, including the model based on 3GPP TR 38.901 for frequencies between 0.5 and 100 GHz. Ray tracing and measured traces can also be used.
+##heba 
+* 5 and 100 GHz. Ray tracing and measured traces can also be used.
 
 * Custom PHY and MAC classes supporting the 3GPP NR frame structure and numerologies.
 
@@ -45,10 +40,7 @@ The documentation of this module is available at [this link](./src/mmwave/doc/mm
 Energy Consumption behaviour of mmwave UE. Check this repository for further details.
 - `ns3-mmwave-iab` is an extended version of `ns3-mmWave` adding wireless relaying capabilities to an ns-3 NetDevice, and the possibility of simulating in-band relaying at mmWave frequencies. Check [this repo](https://github.com/signetlabdei/ns3-mmwave-iab) for further details.
 
-## References 
-The following papers describe in detail the features implemented in the mmWave
-module:
-- [End-to-End Simulation of 5G mmWave Networks](https://ieeexplore.ieee.org/document/8344116/ "comst paper") is a comprehensive tutorial with a detailed description of the whole module. We advise the researchers interested in this module to start reading from this paper;
+## Referencesdetail the features impl/ieeexplore.ieee.org/document/8344116/ "comst paper") is a comprehensive tutorial with a detailed description of the whole module. We advise the researchers interested in this module to start reading from this paper;
 - [Integration of Carrier Aggregation and Dual Connectivity for the ns-3 mmWave Module](https://arxiv.org/abs/1802.06706 "wns3 2018") describes the Carrier Aggregation implementation;
 - [Implementation of A Spatial Channel Model for ns-3](https://arxiv.org/abs/2002.09341 "wns3 2020") describes the integration of the spatial channel model based on the 3GPP specifications TR 38.901 V15.0.0;
 - [Performance Comparison of Dual Connectivity and Hard Handover for LTE-5G Tight Integration](https://arxiv.org/abs/1607.05425 "simutools paper") describes the Dual Connectivity feature.
@@ -226,3 +218,4 @@ If you want to acknowledge our work, please refer to the following pre-print:
       url={https://arxiv.org/abs/2501.00372}, 
 }
 ```
+heba ali
